@@ -1,0 +1,4 @@
+produto_id,nome,preco_tabela,prazo_producao_dias,estoque_acabado
+PA-SUP,Suporte de prateleira de aço,42.00,5,120
+PA-ARM,Armário de aço 2 portas,890.00,12,6
+PA-PER,Perfil U montado,68.00,7,0

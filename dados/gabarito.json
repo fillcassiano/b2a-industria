@@ -1,0 +1,57 @@
+{
+ "empresa": "Ferraz Componentes Metálicos",
+ "data_referencia": "2026-12-17",
+ "rupturas": [
+  "MP-ACO1",
+  "MP-TINTA",
+  "CP-DOBR"
+ ],
+ "abaixo_do_minimo": [
+  "MP-TUBO",
+  "MP-PARF",
+  "MP-ELET"
+ ],
+ "parados_revisar": [
+  "MP-LIXA",
+  "MP-COLA"
+ ],
+ "sem_minimo": [
+  "CP-RODI",
+  "MP-GAS"
+ ],
+ "transito_cobre": [
+  "MP-TINTA"
+ ],
+ "transito_nao_cobre": [
+  "MP-PARF"
+ ],
+ "fornecedores_atrasados": [
+  "F02",
+  "F05"
+ ],
+ "necessidade_agente02": [
+  "MP-ACO1",
+  "CP-DOBR",
+  "MP-TINTA",
+  "CP-RODI",
+  "MP-PARF",
+  "MP-EMBA",
+  "MP-TUBO"
+ ],
+ "sugestoes_via_alerta": [
+  "MP-ELET"
+ ],
+ "sem_necessidade_agente02": [
+  "CP-FECH"
+ ],
+ "consultas_desfecho": {
+  "C01": "RESPONDIDA",
+  "C02": "RESPONDIDA",
+  "C03": "RESPONDIDA",
+  "C04": "RESPONDIDA",
+  "C05": "ENCAMINHADA",
+  "C06": "ENCAMINHADA",
+  "C07": "RESPONDIDA",
+  "C08": "ENCAMINHADA"
+ }
+}

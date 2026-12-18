@@ -1,0 +1,6 @@
+ordem_id,produto_id,quantidade,data_inicio,data_entrega,cliente
+OP-01,PA-ARM,40,2026-12-22,2027-01-09,Construtora Alicerce
+OP-02,PA-SUP,500,2026-12-19,2026-12-29,Ferragens Central
+OP-03,PA-PER,200,2027-01-05,2027-01-16,Construtora Alicerce
+OP-04,PA-ARM,10,2027-01-10,2027-01-23,Depósito União
+OP-05,PA-SUP,100,2027-03-20,2027-03-31,Ferragens Central

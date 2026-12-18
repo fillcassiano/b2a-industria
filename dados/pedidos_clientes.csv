@@ -1,0 +1,5 @@
+pedido_id,cliente,produto_id,quantidade,status,previsao_entrega
+PED-501,Construtora Alicerce,PA-ARM,40,em_producao,2027-01-09
+PED-502,Ferragens Central,PA-SUP,500,em_producao,2026-12-29
+PED-503,Depósito União,PA-SUP,80,entregue,2026-12-10
+PED-504,Construtora Alicerce,PA-PER,200,aguardando_producao,2027-01-16

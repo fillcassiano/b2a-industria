@@ -1,0 +1,15 @@
+codigo,descricao,tipo,unidade,custo,estoque_minimo,fornecedor_id
+MP-ACO1,Chapa de aço 2mm,materia_prima,kg,18.50,30,F01
+MP-TUBO,Tubo de aço 20x20,materia_prima,m,12.80,10,F01
+MP-TINTA,Tinta em pó cinza,materia_prima,kg,46.00,10,F02
+CP-DOBR,Dobradiça industrial,componente,un,9.40,18,F05
+MP-PARF,Parafuso M6,componente,un,0.35,5000,F03
+MP-ELET,Eletrodo de solda,insumo,kg,32.00,9,F04
+CP-FECH,Fechadura industrial,componente,un,21.00,8,F05
+MP-EMBA,Caixa de embalagem,insumo,un,3.20,5,F06
+MP-DISC,Disco de corte,insumo,un,6.50,16,F04
+CP-RODI,Rodízio giratório,componente,un,14.50,,F05
+MP-GAS,Gás de solda (cilindro),insumo,un,210.00,,F04
+MP-LIXA,Lixa grão 120,insumo,un,1.80,9,F03
+MP-COLA,Cola industrial 1kg,insumo,un,28.00,6,F02
+MP-PORC,Porca M6,componente,un,0.22,10,F03

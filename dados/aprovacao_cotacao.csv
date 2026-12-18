@@ -1,0 +1,9 @@
+codigo,decisao,quantidade_aprovada,observacao
+CP-DOBR,APROVADO,100,quantidade reduzida pelo humano nesta rodada (simulação)
+MP-ACO1,APROVADO,,simulação de aprovação para validação do projeto
+MP-TINTA,APROVADO,,simulação de aprovação para validação do projeto
+MP-TUBO,APROVADO,,simulação de aprovação para validação do projeto
+MP-ELET,RECUSADO,,compra de eletrodo adiada pelo humano (simulação)
+MP-PARF,APROVADO,,simulação de aprovação para validação do projeto
+CP-RODI,APROVADO,,simulação de aprovação para validação do projeto
+MP-EMBA,APROVADO,,simulação de aprovação para validação do projeto

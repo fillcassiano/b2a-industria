@@ -1,0 +1,9 @@
+consulta_id,canal,tipo,referencia,mensagem
+C01,whatsapp,status_pedido,PED-501,Como está meu pedido dos armários?
+C02,email,estoque_produto,PA-SUP,Vocês têm suporte de prateleira em estoque?
+C03,whatsapp,preco,PA-ARM,Qual o preço do armário de aço?
+C04,whatsapp,prazo,PA-PER,Qual o prazo para produzir o perfil U?
+C05,email,negociacao,,Consigo um desconto para 1000 unidades?
+C06,whatsapp,reclamacao,,A última entrega chegou com peças riscadas.
+C07,email,status_pedido,PED-504,Quando começa a produção do meu pedido?
+C08,site,outro,,Vocês patrocinam eventos?

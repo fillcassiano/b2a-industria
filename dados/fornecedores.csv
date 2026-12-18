@@ -1,0 +1,7 @@
+fornecedor_id,nome,prazo_prometido_dias,condicao_pagamento,pedido_minimo_reais,atraso_medio_dias,entregas_atrasadas_pct
+F01,Aços Brasil Metais,7,28 dias,2000.00,1.2,12
+F02,TintasPro Industrial,6,21 dias,800.00,3.9,44
+F03,Parafusos & Cia,4,à vista,300.00,0.6,6
+F04,SoldaTech Insumos,5,28 dias,500.00,1.8,18
+F05,Ferragens Sul,9,21/42 dias,1000.00,4.2,51
+F06,Embalagens Prime,3,à vista,400.00,0.4,4
