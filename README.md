@@ -1,7 +1,7 @@
-# Projeto Indústria — B2A Agentes de IA
+# Projeto Indústria: B2A Agentes de IA
 
 Empresa-modelo fictícia **Ferraz Componentes Metálicos** (indústria PME
-— dados sintéticos) com a cadeia principal de agentes construída e
+, dados sintéticos) com a cadeia principal de agentes construída e
 validada, no mesmo padrão do piloto da Distribuidora Horizonte. Desenho
 de referência:
 `~/workspace/goals/b2a-service-sales-launch/files/projeto-empresa-agentes-industria.md`
@@ -32,7 +32,7 @@ simulação rotulado.
 
 Um validador independente por agente em `validacao/validar_agente_0X.py`,
 resultado real em `validacao/resultado_agente_0X.md`. **Status: 6/6
-agentes validados sem divergências** — 6 alertas (3 rupturas),
+agentes validados sem divergências**, 6 alertas (3 rupturas),
 8 sugestões, cotação de R$ 37.307,50, 5 pedidos totalizando
 R$ 36.178,30, 8 atendimentos (5 respondidos, 3 encaminhados).
 
@@ -40,7 +40,7 @@ R$ 36.178,30, 8 atendimentos (5 respondidos, 3 encaminhados).
 
 Nenhum agente decide por humano: sugestão não é compra, cotação não
 fecha negócio, pedido é rascunho, preço fora da tabela e negociação são
-do comercial, e a ficha técnica (BOM) é da engenharia — o Agente 02 a
+do comercial, e a ficha técnica (BOM) é da engenharia, o Agente 02 a
 consome, não a altera. Item com ordem de produção entra no planejamento
 mesmo sem mínimo cadastrado (sinalizado no relatório). Falha de entrada
 = parar, nomear o erro, exit 2, sem saída parcial.
